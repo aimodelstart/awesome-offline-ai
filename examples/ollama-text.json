@@ -1,0 +1,37 @@
+{
+  "scenario": "ollama-text",
+  "items": {
+    "destination-runtime-version": {
+      "status": "unknown",
+      "note": "Synthetic planning example: choose and record a runtime version."
+    },
+    "license-and-source-record": {
+      "status": "unknown",
+      "note": ""
+    },
+    "transfer-integrity-note": {
+      "status": "unknown",
+      "note": ""
+    },
+    "isolation-conditions": {
+      "status": "unknown",
+      "note": ""
+    },
+    "new-fixture-observation": {
+      "status": "unknown",
+      "note": ""
+    },
+    "exact-local-tag": {
+      "status": "missing",
+      "note": "No selected model yet."
+    },
+    "serving-host": {
+      "status": "unknown",
+      "note": ""
+    },
+    "cloud-tools-setting": {
+      "status": "unknown",
+      "note": ""
+    }
+  }
+}
