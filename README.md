@@ -37,6 +37,10 @@ python3 -m unittest -v
 
 The example is deliberately incomplete. The command exits 2 and lists the unknown/missing items. To use it, copy the example and replace its fields with your own observations (not guesses). For another scenario, use `--template SCENARIO_ID` to print a blank JSON template, then save it to a file. Exit 0 means all requested notes are recorded; exit 2 means notes remain incomplete; exit 1 means invalid file or schema. These are record-completeness statuses, not runtime verdicts.
 
+### Compatibility checks
+
+The repository workflow in [Checklist tests](.github/workflows/checklist-tests.yml) is configured to run the existing synthetic tests on Ubuntu with CPython 3.9.25, 3.11 and 3.14. Python 3.9 reached end of life on 2025-10-31; it is included only to check the legacy compatibility floor, not recommended for new installations. Use a currently supported Python release ([Python release status](https://devguide.python.org/versions/)). The maintained minor-version jobs print the actual selected patch version. The workflow does not install package dependencies, fetch model weights, launch model runtimes or establish that a workflow works offline. GitHub may fetch the interpreter during setup; the test suite itself uses only the standard library and local synthetic records. A configured workflow is not a passing hosted test run.
+
 [Methodology, upstream sources and comparison with existing projects](SCENARIOS.md). [Contributing](CONTRIBUTING.md).
 
 Maintained by AI Model Start. MIT applies to our original guide and checklist code only; linked runtimes, model weights, data and voices retain their own licenses. No third-party implementation or weights are distributed here.
